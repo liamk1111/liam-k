@@ -1,0 +1,19 @@
+@charset "utf-8";
+body{
+	background-color: black
+}
+h1 {
+  	color: #FFAE00;
+	text-decoration: underline overline;
+text-shadow: 2px 2px 4px #FFFFFF;
+}
+
+img{
+	width: 400px;
+	border: 15px dotted blue;
+	border-radius: 50%;
+}
+img:hover {
+	border: 25px dotted red;
+	width: 600px;
+}
